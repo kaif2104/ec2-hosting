@@ -1,0 +1,15 @@
+# .NET
+backend/ProductApi/bin/
+backend/ProductApi/obj/
+backend/ProductApi/publish/
+backend/ProductApi/logs/
+*.user
+
+# React
+frontend/product-ui/node_modules/
+frontend/product-ui/build/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
