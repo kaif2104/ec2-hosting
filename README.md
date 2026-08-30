@@ -8,6 +8,9 @@ User → React Frontend (IIS, port 80) → .NET Web API (IIS, port 5000) → Pos
 
 ## Structure
 
+<img width="817" height="494" alt="Screenshot 2026-08-30 at 3 58 48 PM" src="https://github.com/user-attachments/assets/02921a0c-e307-4e89-aec1-d1028e0f4b54" />
+
+
 ```
 backend/ProductApi/       ASP.NET Core 8 Web API (EF Core + Npgsql + Swagger)
 frontend/product-ui/      React app (CRA) with an axios API layer
